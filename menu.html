@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu — Wobbly Oven Bakery</title>
+<meta name="claude:search" content="Menu page of a playful bakery website: filterable grid of illustrated pastries, breads, cakes and cookies with prices, plus a search box. Bright flat colours and cartoon food characters.">
+<meta name="description" content="Croissants, donuts, sourdough, cakes and cookies from Wobbly Oven Bakery.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Wobbly Oven Bakery, home"><span class="art" data-art="oven"></span><span>Wobbly Oven</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="sr">Menu</span><i></i><i></i><i></i></button>
+    <nav id="nav-links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu</a><a href="about.html">Our story</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a class="btn btn-sm" href="order.html">Order now</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+  <span class="eyebrow">The menu</span><h1>Everything we bake</h1>
+  <p class="lead">All made by hand, daily. Sample items and prices shown in rupees &mdash; swap in your own.</p>
+  <div class="toolbar">
+    <div class="chips" role="group" aria-label="Filter by category">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button><button class="chip" data-filter="pastries" aria-pressed="false">Pastries</button>
+      <button class="chip" data-filter="breads" aria-pressed="false">Breads</button><button class="chip" data-filter="cakes" aria-pressed="false">Cakes</button><button class="chip" data-filter="cookies" aria-pressed="false">Cookies</button>
+    </div>
+    <div class="field search"><label class="sr" for="menu-search">Search the menu</label><input id="menu-search" type="search" placeholder="Search e.g. croissant" autocomplete="off"><p class="err" role="alert" hidden></p></div>
+  </div>
+  <p id="menu-count" aria-live="polite" style="font-weight:700;margin-bottom:18px"></p>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap">
+  <div class="grid"><article class="card menu-card reveal" data-cat="pastries" data-name="Butter Croissant" style="--bg:var(--sun)">
+  <div class="art" data-art="croissant" style=""></div>
+  <h3>Butter Croissant</h3><p>Layer upon layer, shatteringly crisp outside, soft and buttery in the middle.</p>
+  <div class="row"><span class="price">&#8377;120</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="pastries" data-name="Almond Croissant" style="--bg:var(--pink)">
+  <div class="art" data-art="croissant" style="--c1:#D9772A;--c2:#EDA04A;--c3:#FFC875"></div>
+  <h3>Almond Croissant</h3><p>Twice-baked with almond cream and a snowfall of toasted flakes.</p>
+  <div class="row"><span class="price">&#8377;150</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="pastries" data-name="Cinnamon Roll" style="--bg:var(--mint)">
+  <div class="art" data-art="roll" style=""></div>
+  <h3>Cinnamon Roll</h3><p>Gooey spirals, brown sugar and cinnamon, finished with cream-cheese icing.</p>
+  <div class="row"><span class="price">&#8377;140</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="pastries" data-name="Strawberry Glazed Donut" style="--bg:var(--lilac)">
+  <div class="art" data-art="donut" style=""></div>
+  <h3>Strawberry Glazed Donut</h3><p>Fluffy yeast donut with a bright pink glaze and rainbow sprinkles.</p>
+  <div class="row"><span class="price">&#8377;100</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="pastries" data-name="Lemon Sunshine Donut" style="--bg:var(--peach)">
+  <div class="art" data-art="donut" style="--icing:#FFD84D;--dough:#E6A15C"></div>
+  <h3>Lemon Sunshine Donut</h3><p>Zesty lemon glaze for the days that need a little sun.</p>
+  <div class="row"><span class="price">&#8377;110</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="breads" data-name="Sourdough Boule" style="--bg:var(--sky)">
+  <div class="art" data-art="loaf" style=""></div>
+  <h3>Sourdough Boule</h3><p>Slow-fermented 24 hours, blistered crust, tangy open crumb.</p>
+  <div class="row"><span class="price">&#8377;280</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="breads" data-name="Country Baguette" style="--bg:var(--sun)">
+  <div class="art" data-art="baguette" style=""></div>
+  <h3>Country Baguette</h3><p>Crackly outside, airy inside. Best torn, not sliced.</p>
+  <div class="row"><span class="price">&#8377;90</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="cakes" data-name="Vanilla Cupcake" style="--bg:var(--pink)">
+  <div class="art" data-art="cupcake" style=""></div>
+  <h3>Vanilla Cupcake</h3><p>Fluffy vanilla sponge, pink buttercream swirl, a cherry on top.</p>
+  <div class="row"><span class="price">&#8377;90</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="cakes" data-name="Red Velvet Cupcake" style="--bg:var(--mint)">
+  <div class="art" data-art="cupcake" style="--wrap:#FF5A36;--icing:#FFFAEE;--icing2:#FFFFFF"></div>
+  <h3>Red Velvet Cupcake</h3><p>Cocoa-kissed crimson crumb with tangy cream-cheese frosting.</p>
+  <div class="row"><span class="price">&#8377;110</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="cakes" data-name="Chocolate Fudge Slice" style="--bg:var(--lilac)">
+  <div class="art" data-art="cake" style="--icing:#8A5A44"></div>
+  <h3>Chocolate Fudge Slice</h3><p>Three layers of dark chocolate, cream and a glossy ganache drip.</p>
+  <div class="row"><span class="price">&#8377;180</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="cookies" data-name="Choc-Chip Cookie" style="--bg:var(--peach)">
+  <div class="art" data-art="cookie" style=""></div>
+  <h3>Choc-Chip Cookie</h3><p>Big, chewy, with pools of dark chocolate. One bite already taken (sorry).</p>
+  <div class="row"><span class="price">&#8377;70</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article><article class="card menu-card reveal" data-cat="cookies" data-name="Oat &amp; Raisin Cookie" style="--bg:var(--sky)">
+  <div class="art" data-art="cookie" style="--cookie:#C99560;--chip:#7A4A8A"></div>
+  <h3>Oat &amp; Raisin Cookie</h3><p>Soft oats, plump raisins and a whisper of cinnamon.</p>
+  <div class="row"><span class="price">&#8377;70</span><a class="link-arrow" href="order.html">Add to order</a></div>
+</article></div>
+  <p id="menu-empty" class="empty">No bakes match that. Try another word!</p>
+  <p class="note"><strong>Allergy note:</strong> our kitchen handles wheat, dairy, eggs, nuts and soy. Ask us about ingredients before you order. Custom and whole cakes need 48 hours&rsquo; notice.</p>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="logo" style="font:1.8rem var(--display);margin-bottom:10px">Wobbly Oven</p>
+        <p>Small-batch bakes, made by hand every morning. Come hungry, leave floury.</p>
+        <p style="margin-top:14px"><span class="open-pill" data-open>Open hours</span></p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="menu.html">Menu</a></li><li><a href="about.html">Our story</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="order.html">Order online</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+      <div><h3>Visit</h3><ul>
+        <li>12 Flour Lane, Your City</li><li>Mon–Fri 7am–6pm</li><li>Sat 7am–8pm</li><li>Sun 8am–4pm</li></ul></div>
+      <div><h3>Freshly baked news</h3>
+        <form class="nl-form" novalidate>
+          <div class="field"><label class="sr" for="nl-email">Email address</label>
+          <div class="nl"><input id="nl-email" name="email" type="email" placeholder="you@email.com" autocomplete="email"><button class="btn btn-alt btn-sm" type="submit">Join</button></div>
+          <p class="err" role="alert"></p></div>
+          <p class="formmsg" role="status"></p>
+        </form>
+        <p style="font-size:.9rem;opacity:.8">Seasonal specials, once a week. No spam, only crumbs.</p>
+      </div>
+    </div>
+    <p class="legal">&copy; Wobbly Oven Bakery. Demo site: address, hours, prices and menu are sample content to replace with your own. Illustrations are original artwork.</p>
+  </div>
+</footer>
+<script defer src="js/art.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/restore.js"></script>
+</body>
+</html>

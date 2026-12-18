@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — Wobbly Oven Bakery</title>
+<meta name="claude:search" content="Gallery page of a playful bakery website with an animated mix-rise-bake reel (play, pause, optional oven ding sound) and a wall of illustrated food tiles that open in a zoom view.">
+<meta name="description" content="Watch a bake and browse illustrated snapshots from Wobbly Oven Bakery.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Wobbly Oven Bakery, home"><span class="art" data-art="oven"></span><span>Wobbly Oven</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="sr">Menu</span><i></i><i></i><i></i></button>
+    <nav id="nav-links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our story</a><a href="gallery.html" aria-current="page">Gallery</a><a href="contact.html">Contact</a><a class="btn btn-sm" href="order.html">Order now</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+  <span class="eyebrow">Gallery &amp; video</span><h1>Peek inside the bakery</h1>
+  <p class="lead">Watch a bake from mix to ding, then browse the snapshot wall. Tap any tile to zoom.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="reel reveal" aria-label="Animated reel showing how a bake goes from mixing to fresh out of the oven">
+    <div class="reel-screen">
+      <div class="reel-step"><div class="art" data-art="bowl"></div></div>
+      <div class="reel-step"><div class="art" data-art="bowl" style="--bowl:#FF5A36"></div></div>
+      <div class="reel-step"><div class="art" data-art="oven"></div></div>
+      <div class="reel-step"><div class="art" data-art="croissant" style="width:70%;margin:auto"></div></div>
+      <p class="reel-cap" aria-live="polite"></p>
+    </div>
+    <div class="reel-bar">
+      <button class="btn btn-sm" id="reel-play" type="button" aria-pressed="true">Pause</button>
+      <div class="progress" aria-hidden="true"><i></i></div>
+      <label class="toggle"><input type="checkbox" id="reel-sound"> Oven &ldquo;ding&rdquo; sound</label>
+    </div>
+  </div>
+  <p style="margin-top:14px;font-size:.92rem;opacity:.8">This reel is an animation made from the site&rsquo;s own illustrations. To use real footage, drop an MP4 into the page with a standard video tag.</p>
+</div></section>
+
+<section class="section" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:30px">Snapshot wall</h2>
+  <div class="tiles"><button class="tile reveal" data-cap="Golden hour croissant" style="--bg:var(--sun)"><div class="art" data-art="croissant" style=""></div><span>Golden hour croissant</span></button><button class="tile reveal" data-cap="Sprinkle day" style="--bg:var(--pink)"><div class="art" data-art="donut" style=""></div><span>Sprinkle day</span></button><button class="tile reveal big" data-cap="Sourdough, scored" style="--bg:var(--peach)"><div class="art" data-art="loaf" style=""></div><span>Sourdough, scored</span></button><button class="tile reveal" data-cap="Tiny cakes, big feelings" style="--bg:var(--lilac)"><div class="art" data-art="cupcake" style=""></div><span>Tiny cakes, big feelings</span></button><button class="tile reveal" data-cap="Spiral season" style="--bg:var(--mint)"><div class="art" data-art="roll" style=""></div><span>Spiral season</span></button><button class="tile reveal" data-cap="One bite missing" style="--bg:var(--sky)"><div class="art" data-art="cookie" style=""></div><span>One bite missing</span></button><button class="tile reveal" data-cap="Fudge drip" style="--bg:var(--sun)"><div class="art" data-art="cake" style="--icing:#FF8FB1"></div><span>Fudge drip</span></button><button class="tile reveal" data-cap="The wobbly oven itself" style="--bg:var(--mint)"><div class="art" data-art="oven" style=""></div><span>The wobbly oven itself</span></button><button class="tile reveal big" data-cap="Baguette o’clock" style="--bg:var(--pink)"><div class="art" data-art="baguette" style=""></div><span>Baguette o&rsquo;clock</span></button></div>
+</div></section>
+
+<dialog id="lightbox" aria-label="Enlarged picture"><button class="btn btn-sm close" id="lb-close" type="button">Close</button><div class="art" id="lb-art"></div><p id="lb-cap"></p></dialog>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="logo" style="font:1.8rem var(--display);margin-bottom:10px">Wobbly Oven</p>
+        <p>Small-batch bakes, made by hand every morning. Come hungry, leave floury.</p>
+        <p style="margin-top:14px"><span class="open-pill" data-open>Open hours</span></p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="menu.html">Menu</a></li><li><a href="about.html">Our story</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="order.html">Order online</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+      <div><h3>Visit</h3><ul>
+        <li>12 Flour Lane, Your City</li><li>Mon–Fri 7am–6pm</li><li>Sat 7am–8pm</li><li>Sun 8am–4pm</li></ul></div>
+      <div><h3>Freshly baked news</h3>
+        <form class="nl-form" novalidate>
+          <div class="field"><label class="sr" for="nl-email">Email address</label>
+          <div class="nl"><input id="nl-email" name="email" type="email" placeholder="you@email.com" autocomplete="email"><button class="btn btn-alt btn-sm" type="submit">Join</button></div>
+          <p class="err" role="alert"></p></div>
+          <p class="formmsg" role="status"></p>
+        </form>
+        <p style="font-size:.9rem;opacity:.8">Seasonal specials, once a week. No spam, only crumbs.</p>
+      </div>
+    </div>
+    <p class="legal">&copy; Wobbly Oven Bakery. Demo site: address, hours, prices and menu are sample content to replace with your own. Illustrations are original artwork.</p>
+  </div>
+</footer>
+<script defer src="js/art.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/restore.js"></script>
+</body>
+</html>

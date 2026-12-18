@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Wobbly Oven Bakery</title>
+<meta name="claude:search" content="Contact page for a bakery with a validated message form, an illustrated map, live open-now opening hours and an FAQ accordion, in a bright flat-colour illustrated style.">
+<meta name="description" content="Contact, opening hours, map and FAQ for Wobbly Oven Bakery.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Wobbly Oven Bakery, home"><span class="art" data-art="oven"></span><span>Wobbly Oven</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="sr">Menu</span><i></i><i></i><i></i></button>
+    <nav id="nav-links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our story</a><a href="gallery.html">Gallery</a><a href="contact.html" aria-current="page">Contact</a><a class="btn btn-sm" href="order.html">Order now</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+  <span class="eyebrow">Say hello</span><h1>Find the oven</h1>
+  <p class="lead">Questions, party orders, or just want to tell us about your favourite croissant? Drop us a note.</p>
+</div></section>
+<section class="section"><div class="wrap split" style="align-items:start">
+  <div class="form-card">
+    <form id="contact-form" class="form" novalidate>
+      <div class="field"><label for="c-name">Name</label><input id="c-name" name="name" autocomplete="name"><p class="err" role="alert"></p></div>
+      <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email"><p class="err" role="alert"></p></div>
+      <div class="field"><label for="c-topic">Topic</label><select id="c-topic" name="topic"><option>General question</option><option>Party or event order</option><option>Custom cake</option><option>Feedback</option></select><p class="err" role="alert" hidden></p></div>
+      <div class="field"><label for="c-msg">Message</label><textarea id="c-msg" name="message"></textarea><p class="err" role="alert"></p></div>
+      <button class="btn" type="submit">Send message</button>
+    </form>
+    <div class="success" id="contact-done" role="status"><div class="art" data-art="hello"></div><h2>Message noted!</h2><p style="margin-top:10px">Demo only: nothing was sent yet. Connect this form to your email or a form service to go live.</p></div>
+  </div>
+  <div style="display:grid;gap:24px">
+    <div class="map reveal" aria-label="Illustrated map showing the bakery location">
+      <svg viewBox="0 0 400 260" role="img" aria-label="Illustrated map: the bakery sits where Flour Lane meets Rye Street">
+        <rect width="400" height="260" fill="#6FDDB2"/><path d="M0 150H400M0 150" stroke="#FFFAEE" stroke-width="36"/><path d="M210 0V260" stroke="#FFFAEE" stroke-width="30"/>
+        <rect x="20" y="20" width="150" height="90" rx="16" fill="#FFC52E"/><rect x="250" y="30" width="130" height="80" rx="16" fill="#FF9EC4"/><rect x="30" y="190" width="140" height="56" rx="16" fill="#B9A6FF"/><rect x="250" y="190" width="120" height="56" rx="16" fill="#9CC8FF"/>
+        <text x="40" y="154" font-family="DM Sans,sans-serif" font-weight="700" font-size="13" fill="#1D1A2F">FLOUR LANE</text>
+        <g transform="translate(186 74)"><path d="M24 0C10 0 0 10 0 24c0 18 24 40 24 40s24-22 24-40C48 10 38 0 24 0Z" fill="#FF5A36" stroke="#1D1A2F" stroke-width="3"/><circle cx="24" cy="24" r="9" fill="#FFF3DC"/></g>
+      </svg></div>
+    <div class="form-card" style="padding:26px">
+      <h3>Opening hours</h3>
+      <p style="margin:8px 0 14px"><span class="open-pill" data-open>Hours</span></p>
+      <table class="hours"><tbody><tr><td>Monday &ndash; Friday</td><td>7am &ndash; 6pm</td></tr><tr><td>Saturday</td><td>7am &ndash; 8pm</td></tr><tr><td>Sunday</td><td>8am &ndash; 4pm</td></tr></tbody></table>
+      <p style="margin-top:16px"><strong>12 Flour Lane, Your City</strong><br>hello@wobblyoven.example &middot; +91 00000 00000</p>
+    </div>
+  </div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap" style="max-width:820px">
+  <h2 style="margin-bottom:28px">Quick answers</h2><details><summary>Do you take custom cake orders?</summary><p>Yes! Describe it on the order page and give us 48 hours. We&rsquo;ll confirm size, flavour and price.</p></details><details><summary>Is anything vegan or gluten-free?</summary><p>We bake some vegan cookies on request, but our kitchen handles wheat, dairy, eggs and nuts, so we can&rsquo;t promise allergen-free.</p></details><details><summary>Do you deliver?</summary><p>Locally, for a small flat fee. Add your address on the order page.</p></details><details><summary>Can I pre-order for a party?</summary><p>Absolutely. Large orders are best placed three days ahead.</p></details>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="logo" style="font:1.8rem var(--display);margin-bottom:10px">Wobbly Oven</p>
+        <p>Small-batch bakes, made by hand every morning. Come hungry, leave floury.</p>
+        <p style="margin-top:14px"><span class="open-pill" data-open>Open hours</span></p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="menu.html">Menu</a></li><li><a href="about.html">Our story</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="order.html">Order online</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+      <div><h3>Visit</h3><ul>
+        <li>12 Flour Lane, Your City</li><li>Mon–Fri 7am–6pm</li><li>Sat 7am–8pm</li><li>Sun 8am–4pm</li></ul></div>
+      <div><h3>Freshly baked news</h3>
+        <form class="nl-form" novalidate>
+          <div class="field"><label class="sr" for="nl-email">Email address</label>
+          <div class="nl"><input id="nl-email" name="email" type="email" placeholder="you@email.com" autocomplete="email"><button class="btn btn-alt btn-sm" type="submit">Join</button></div>
+          <p class="err" role="alert"></p></div>
+          <p class="formmsg" role="status"></p>
+        </form>
+        <p style="font-size:.9rem;opacity:.8">Seasonal specials, once a week. No spam, only crumbs.</p>
+      </div>
+    </div>
+    <p class="legal">&copy; Wobbly Oven Bakery. Demo site: address, hours, prices and menu are sample content to replace with your own. Illustrations are original artwork.</p>
+  </div>
+</footer>
+<script defer src="js/art.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/restore.js"></script>
+</body>
+</html>

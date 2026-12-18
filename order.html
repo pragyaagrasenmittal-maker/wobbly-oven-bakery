@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Order — Wobbly Oven Bakery</title>
+<meta name="claude:search" content="Order page for a bakery: quantity steppers for each illustrated bake, pickup or delivery choice, date and time pickers, a custom cake notes box, form validation and a live order total.">
+<meta name="description" content="Order bakes for pickup or delivery from Wobbly Oven Bakery.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="Wobbly Oven Bakery, home"><span class="art" data-art="oven"></span><span>Wobbly Oven</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links"><span class="sr">Menu</span><i></i><i></i><i></i></button>
+    <nav id="nav-links" aria-label="Main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">Our story</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a><a class="btn btn-sm" href="order.html" aria-current="page">Order now</a></nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-hero"><div class="wrap">
+  <span class="eyebrow">Order online</span><h1>Place an order</h1>
+  <p class="lead">Pick your bakes, choose a time, done. This is a demo form: it checks your answers but doesn&rsquo;t send them anywhere yet.</p>
+</div></section>
+<section class="section"><div class="wrap order-grid">
+  <div class="form-card">
+    <form id="order-form" class="form" novalidate>
+      <fieldset class="field"><legend>1 &middot; Choose your bakes</legend>
+        <div class="order-rows"><div class="order-row" data-price="120" data-name="Butter Croissant" style="--bg:var(--sun)">
+  <div class="art" data-art="croissant" style=""></div>
+  <div><b>Butter Croissant</b><small>&#8377;120 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Butter Croissant">&minus;</button><input id="q-croissant" name="q-croissant" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Butter Croissant quantity"><button type="button" class="plus" aria-label="One more Butter Croissant">+</button></div>
+</div><div class="order-row" data-price="150" data-name="Almond Croissant" style="--bg:var(--pink)">
+  <div class="art" data-art="croissant" style="--c1:#D9772A;--c2:#EDA04A;--c3:#FFC875"></div>
+  <div><b>Almond Croissant</b><small>&#8377;150 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Almond Croissant">&minus;</button><input id="q-almond" name="q-almond" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Almond Croissant quantity"><button type="button" class="plus" aria-label="One more Almond Croissant">+</button></div>
+</div><div class="order-row" data-price="140" data-name="Cinnamon Roll" style="--bg:var(--mint)">
+  <div class="art" data-art="roll" style=""></div>
+  <div><b>Cinnamon Roll</b><small>&#8377;140 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Cinnamon Roll">&minus;</button><input id="q-roll" name="q-roll" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Cinnamon Roll quantity"><button type="button" class="plus" aria-label="One more Cinnamon Roll">+</button></div>
+</div><div class="order-row" data-price="100" data-name="Strawberry Glazed Donut" style="--bg:var(--lilac)">
+  <div class="art" data-art="donut" style=""></div>
+  <div><b>Strawberry Glazed Donut</b><small>&#8377;100 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Strawberry Glazed Donut">&minus;</button><input id="q-glazed" name="q-glazed" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Strawberry Glazed Donut quantity"><button type="button" class="plus" aria-label="One more Strawberry Glazed Donut">+</button></div>
+</div><div class="order-row" data-price="110" data-name="Lemon Sunshine Donut" style="--bg:var(--peach)">
+  <div class="art" data-art="donut" style="--icing:#FFD84D;--dough:#E6A15C"></div>
+  <div><b>Lemon Sunshine Donut</b><small>&#8377;110 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Lemon Sunshine Donut">&minus;</button><input id="q-lemon" name="q-lemon" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Lemon Sunshine Donut quantity"><button type="button" class="plus" aria-label="One more Lemon Sunshine Donut">+</button></div>
+</div><div class="order-row" data-price="280" data-name="Sourdough Boule" style="--bg:var(--sky)">
+  <div class="art" data-art="loaf" style=""></div>
+  <div><b>Sourdough Boule</b><small>&#8377;280 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Sourdough Boule">&minus;</button><input id="q-boule" name="q-boule" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Sourdough Boule quantity"><button type="button" class="plus" aria-label="One more Sourdough Boule">+</button></div>
+</div><div class="order-row" data-price="90" data-name="Country Baguette" style="--bg:var(--sun)">
+  <div class="art" data-art="baguette" style=""></div>
+  <div><b>Country Baguette</b><small>&#8377;90 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Country Baguette">&minus;</button><input id="q-baguette" name="q-baguette" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Country Baguette quantity"><button type="button" class="plus" aria-label="One more Country Baguette">+</button></div>
+</div><div class="order-row" data-price="90" data-name="Vanilla Cupcake" style="--bg:var(--pink)">
+  <div class="art" data-art="cupcake" style=""></div>
+  <div><b>Vanilla Cupcake</b><small>&#8377;90 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Vanilla Cupcake">&minus;</button><input id="q-vanilla" name="q-vanilla" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Vanilla Cupcake quantity"><button type="button" class="plus" aria-label="One more Vanilla Cupcake">+</button></div>
+</div><div class="order-row" data-price="110" data-name="Red Velvet Cupcake" style="--bg:var(--mint)">
+  <div class="art" data-art="cupcake" style="--wrap:#FF5A36;--icing:#FFFAEE;--icing2:#FFFFFF"></div>
+  <div><b>Red Velvet Cupcake</b><small>&#8377;110 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Red Velvet Cupcake">&minus;</button><input id="q-velvet" name="q-velvet" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Red Velvet Cupcake quantity"><button type="button" class="plus" aria-label="One more Red Velvet Cupcake">+</button></div>
+</div><div class="order-row" data-price="180" data-name="Chocolate Fudge Slice" style="--bg:var(--lilac)">
+  <div class="art" data-art="cake" style="--icing:#8A5A44"></div>
+  <div><b>Chocolate Fudge Slice</b><small>&#8377;180 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Chocolate Fudge Slice">&minus;</button><input id="q-fudge" name="q-fudge" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Chocolate Fudge Slice quantity"><button type="button" class="plus" aria-label="One more Chocolate Fudge Slice">+</button></div>
+</div><div class="order-row" data-price="70" data-name="Choc-Chip Cookie" style="--bg:var(--peach)">
+  <div class="art" data-art="cookie" style=""></div>
+  <div><b>Choc-Chip Cookie</b><small>&#8377;70 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Choc-Chip Cookie">&minus;</button><input id="q-chip" name="q-chip" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Choc-Chip Cookie quantity"><button type="button" class="plus" aria-label="One more Choc-Chip Cookie">+</button></div>
+</div><div class="order-row" data-price="70" data-name="Oat &amp; Raisin Cookie" style="--bg:var(--sky)">
+  <div class="art" data-art="cookie" style="--cookie:#C99560;--chip:#7A4A8A"></div>
+  <div><b>Oat &amp; Raisin Cookie</b><small>&#8377;70 each</small></div>
+  <div class="stepper"><button type="button" class="minus" aria-label="One less Oat &amp; Raisin Cookie">&minus;</button><input id="q-oat" name="q-oat" type="number" min="0" max="20" value="0" inputmode="numeric" aria-label="Oat &amp; Raisin Cookie quantity"><button type="button" class="plus" aria-label="One more Oat &amp; Raisin Cookie">+</button></div>
+</div></div>
+        <p class="err" id="e-items" role="alert"></p>
+      </fieldset>
+      <fieldset class="field"><legend>2 &middot; Pickup or delivery</legend>
+        <div class="choices">
+          <label class="choice"><input type="radio" name="mode" value="pickup" checked><span>Pickup (free)</span></label>
+          <label class="choice"><input type="radio" name="mode" value="delivery"><span>Delivery (&#8377;40)</span></label>
+        </div>
+      </fieldset>
+      <div class="two">
+        <div class="field"><label for="o-date">Date</label><input id="o-date" name="date" type="date"><p class="err" role="alert"></p></div>
+        <div class="field"><label for="o-time">Time</label><select id="o-time" name="time"><option value="">Choose a time</option><option value="07:00">7:00 am</option><option value="07:30">7:30 am</option><option value="08:00">8:00 am</option><option value="08:30">8:30 am</option><option value="09:00">9:00 am</option><option value="09:30">9:30 am</option><option value="10:00">10:00 am</option><option value="10:30">10:30 am</option><option value="11:00">11:00 am</option><option value="11:30">11:30 am</option><option value="12:00">12:00 pm</option><option value="12:30">12:30 pm</option><option value="13:00">1:00 pm</option><option value="13:30">1:30 pm</option><option value="14:00">2:00 pm</option><option value="14:30">2:30 pm</option><option value="15:00">3:00 pm</option><option value="15:30">3:30 pm</option><option value="16:00">4:00 pm</option><option value="16:30">4:30 pm</option><option value="17:00">5:00 pm</option><option value="17:30">5:30 pm</option><option value="18:00">6:00 pm</option><option value="18:30">6:30 pm</option></select><p class="err" role="alert"></p></div>
+      </div>
+      <div class="two">
+        <div class="field"><label for="o-name">Your name</label><input id="o-name" name="name" autocomplete="name"><p class="err" role="alert"></p></div>
+        <div class="field"><label for="o-phone">Phone</label><input id="o-phone" name="phone" type="tel" autocomplete="tel" placeholder="98765 43210"><p class="err" role="alert"></p></div>
+      </div>
+      <div class="field" id="addr-wrap" hidden><label for="o-address">Delivery address</label><textarea id="o-address" name="address" style="min-height:90px" autocomplete="street-address"></textarea><p class="err" role="alert"></p></div>
+      <div class="field"><label for="o-cake">Custom cake or notes <span class="hint">(optional)</span></label><textarea id="o-cake" name="cake" placeholder="e.g. 1 kg chocolate cake, 'Happy Birthday Asha', no nuts"></textarea><p class="err" role="alert"></p></div>
+      <button class="btn" type="submit">Place order</button>
+    </form>
+    <div class="success" id="order-done" role="status" tabindex="-1">
+      <div class="art" data-art="hello"></div>
+      <h2>Thank you, <span id="done-name"></span>!</h2>
+      <p style="margin-top:12px">Order <strong id="done-ref"></strong> is noted for <strong id="done-when"></strong>.</p>
+      <p style="font-size:.92rem;opacity:.8">Demo only: no order was actually sent.</p>
+      <div class="btn-row" style="justify-content:center"><button class="btn btn-alt" type="button" id="order-again">Start another</button><a class="btn" href="menu.html">Back to menu</a></div>
+    </div>
+  </div>
+  <aside class="summary" aria-live="polite"><h2 style="font-size:2rem">Your order</h2>
+    <ul id="sum-list"></ul><p id="sum-fee" style="font-weight:700"></p>
+    <div class="total"><span>Total</span><span id="sum-total">&#8377;0</span></div></aside>
+</div></section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="logo" style="font:1.8rem var(--display);margin-bottom:10px">Wobbly Oven</p>
+        <p>Small-batch bakes, made by hand every morning. Come hungry, leave floury.</p>
+        <p style="margin-top:14px"><span class="open-pill" data-open>Open hours</span></p>
+      </div>
+      <div><h3>Explore</h3><ul>
+        <li><a href="menu.html">Menu</a></li><li><a href="about.html">Our story</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="order.html">Order online</a></li><li><a href="contact.html">Contact &amp; FAQ</a></li></ul></div>
+      <div><h3>Visit</h3><ul>
+        <li>12 Flour Lane, Your City</li><li>Mon–Fri 7am–6pm</li><li>Sat 7am–8pm</li><li>Sun 8am–4pm</li></ul></div>
+      <div><h3>Freshly baked news</h3>
+        <form class="nl-form" novalidate>
+          <div class="field"><label class="sr" for="nl-email">Email address</label>
+          <div class="nl"><input id="nl-email" name="email" type="email" placeholder="you@email.com" autocomplete="email"><button class="btn btn-alt btn-sm" type="submit">Join</button></div>
+          <p class="err" role="alert"></p></div>
+          <p class="formmsg" role="status"></p>
+        </form>
+        <p style="font-size:.9rem;opacity:.8">Seasonal specials, once a week. No spam, only crumbs.</p>
+      </div>
+    </div>
+    <p class="legal">&copy; Wobbly Oven Bakery. Demo site: address, hours, prices and menu are sample content to replace with your own. Illustrations are original artwork.</p>
+  </div>
+</footer>
+<script defer src="js/art.js"></script>
+<script defer src="js/site.js"></script>
+<script defer src="js/restore.js"></script>
+</body>
+</html>
